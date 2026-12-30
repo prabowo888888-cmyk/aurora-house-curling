@@ -1,0 +1,25 @@
+/* Aurora House page frame: a dark hall around a lit sheet of ice. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  background: radial-gradient(1200px 700px at 50% -10%, #173a4d 0%, #0a1622 55%, #050b12 100%);
+  font-family: "Segoe UI", system-ui, sans-serif; color: #e8f4f8;
+}
+#rink-wrap { width: min(1280px, 100vw); }
+#sheet {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(160,220,240,.25);
+  cursor: crosshair; touch-action: none;
+}
+#controls {
+  display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+  padding: 12px 4px 4px;
+}
+#controls button {
+  background: #12303f; color: #dff3fa; border: 1px solid #2c5a70;
+  border-radius: 999px; padding: 8px 16px; font-size: 15px; cursor: pointer;
+}
+#controls button:hover { background: #1a4256; }
+#controls button.active { background: #0e6e8c; border-color: #57c8e8; }
+#sweep-btn:active { background: #b7791f; }
+#hint { color: #9fc6d4; font-size: 14px; margin-left: auto; }

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora House — 8 Ends, 16 Stones, 3 Shot Types, 1 Hammer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="rink-wrap">
+  <canvas id="sheet" width="1280" height="720" aria-label="Aurora House curling sheet"></canvas>
+  <div id="controls">
+    <button id="curl-left" type="button">⟲ In-turn (Q)</button>
+    <button id="curl-right" type="button">⟳ Out-turn (E)</button>
+    <button id="sweep-btn" type="button">🧹 Sweep! (hold Space)</button>
+    <button id="restart-btn" type="button">New match</button>
+    <span id="hint">Drag from the stone to aim — longer drag, heavier weight. Release to throw.</span>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
